@@ -2,11 +2,20 @@ This page provides information on developing the Magic Lantern Android Studio **
 
 # Table of Contents
 
+* [Dependencies](#dependencies)
 * [Build Application Framework Stages Library](#build-application-framework-stages-library)
   * [Export Jars](#export-jars)
     * [Export Sources Jar](#export-sources-jar)
   * [Stage Jars](#stage-jars)
 * [Unit Testing](#unit-testing)
+
+## Dependencies
+
+The following Magic Lantern Android Studio libraries must first be built prior to building the stages.jar library.
+
+* [mlmath.jar](https://github.com/magic-lantern-android-studio/core-math/wiki/Developer-Home-Page)
+* [mlert.jar](https://github.com/magic-lantern-android-studio/core-runtime/wiki/Developer-Home-Page)
+* [parts.jar](https://github.com/magic-lantern-android-studio/parts-base/wiki/Developer-Home-Page)
 
 ## Build Application Framework Stages Library
 
